@@ -17,7 +17,7 @@ http://ssp.shillest.net/bts/?project=ms&action=top
 
 「Issues」が日本語化されたらこっちも使おうとは思いますが、とりあえず…
 
-パッチを投げる方は [[ForDevelopers|開発者の方へ]] を読んでください。
+パッチを投げる方は [[開発者の方へ|ForDevelopers]] を読んでください。
 
 # ライセンス #
 | **対象** | **ライセンス** |

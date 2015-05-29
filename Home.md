@@ -14,7 +14,7 @@ https://code.google.com/p/yaya-shiori/downloads/list
 
 上の「Source」をクリックするとソースコードが見られます。
 
-更新履歴は ChangeLog で。
+更新履歴は [ChangeLog] で。
 
 # バグ報告・機能提案 #
 http://ssp.shillest.net/bts/?project=ms&action=top

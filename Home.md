@@ -8,7 +8,7 @@ AYAに対して、必要な機能追加、バグ修正等を行っていきま�
 
 https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_web#list
 
-右の「Source」をクリックするとソースコードが見られます。
+右の「Code」をクリックするとソースコードが見られます。
 
 更新履歴は [[ChangeLog]] で。
 

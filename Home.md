@@ -8,13 +8,9 @@ AYAに対して、必要な機能追加、バグ修正等を行っていきま�
 
 https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_web#list
 
-旧バージョンはこちら
+右の「Source」をクリックするとソースコードが見られます。
 
-https://code.google.com/p/yaya-shiori/downloads/list
-
-上の「Source」をクリックするとソースコードが見られます。
-
-更新履歴は [ChangeLog] で。
+更新履歴は [[ChangeLog]] で。
 
 # バグ報告・機能提案 #
 http://ssp.shillest.net/bts/?project=ms&action=top

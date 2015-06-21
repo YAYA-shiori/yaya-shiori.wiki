@@ -2,6 +2,8 @@
 
 [さらに旧バージョン](https://code.google.com/p/yaya-shiori/downloads/list)
 
+[[更新履歴|ChangeLog]]
+
 [GitHub Home](https://github.com/ponapalt/yaya-shiori)
 
 [整備班/YAYA](http://ms.shillest.net/yaya.xhtml)

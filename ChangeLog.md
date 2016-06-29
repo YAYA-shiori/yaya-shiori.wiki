@@ -1,3 +1,6 @@
+## Tc550-1
+  * ,= 演算子での配列追加や += 演算子での文字列結合を超高速化した
+
 ## Tc549-1
   * 正規表現ライブラリをboost::regexから [DEELX](http://www.regexlab.com/en/deelx/) に変更した
 

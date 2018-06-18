@@ -1,4 +1,6 @@
-[ダウンロード](https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_web#list)
+[ダウンロード](https://github.com/ponapalt/yaya-shiori/releases)
+
+[旧バージョン](https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_web#list)
 
 [さらに旧バージョン](https://code.google.com/p/yaya-shiori/downloads/list)
 

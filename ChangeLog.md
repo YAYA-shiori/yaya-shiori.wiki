@@ -1,3 +1,6 @@
+## Tc554-1
+  * FWRITEDECODE追加(FREADENCODEの逆処理)
+
 ## Tc553-1
   * URLエンコーディングとプラスパーセントエンコーディングを分離
 

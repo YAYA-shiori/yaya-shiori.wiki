@@ -1,7 +1,7 @@
 
 ## Tc555-2
 
-  * Pull Request #13 from @nikolat 
+  * Pull Request #13 from @nikolat https://github.com/ponapalt/yaya-shiori/pull/13
 
 ## Tc555-1
 

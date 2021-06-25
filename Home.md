@@ -21,6 +21,12 @@ https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_we
 
 更新履歴は [[ChangeLog]] で。
 
+# ゴースト開発テンプレート #
+
+紺野ややめ
+
+https://github.com/ponapalt/konnoyayame
+
 # バグ報告・機能提案 #
 http://ssp.shillest.net/bts/?project=ms&action=top
 

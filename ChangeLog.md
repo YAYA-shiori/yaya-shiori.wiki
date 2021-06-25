@@ -1,3 +1,8 @@
+
+## Tc555-2
+
+  * Pull Request #13 from @nikolat 
+
 ## Tc555-1
 
   * GETERRORLOG追加 (エラーログ取得)

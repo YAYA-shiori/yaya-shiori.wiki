@@ -5,7 +5,7 @@ AYAに対して、必要な機能追加、バグ修正等を行っていきま�
 
 # ダウンロード #
 
-# 現行
+## 現行
 
 GitHubのリリース機能を使用しています。"Assets"のすぐ下のzipファイルをダウンロードしてください。
 
@@ -16,6 +16,8 @@ https://github.com/ponapalt/yaya-shiori/releases
 下記の Google ドライブからどうぞ。
 
 https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_web#list
+
+## その他
 
 右の「Code」をクリックするとソースコードが見られます。
 

@@ -1,3 +1,8 @@
+## Tc556-2
+
+  * GETSETTING('coreinfo.mode') // normal か emergency を返す
+  * GETERRORLOG() が返すログを直近20から100エラーに緩和
+
 ## Tc556-1
 
   * DICLOAD関数追加：辞書の動的読み込み

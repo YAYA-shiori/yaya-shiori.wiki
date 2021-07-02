@@ -1,3 +1,7 @@
+## Tc556-3
+
+  * 英語エラーメッセージのミス修正
+
 ## Tc556-2
 
   * GETSETTING('coreinfo.mode') // normal か emergency を返す

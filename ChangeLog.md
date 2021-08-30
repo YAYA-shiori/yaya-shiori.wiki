@@ -1,3 +1,15 @@
+## Tc560-1
+
+* DICLOADがエラーになった時の挙動不審な点を根本的に修正した
+* 設定ファイルに以下の項目を追加した
+    * iolog.filter.keyword (旧：ignoreiolog)
+    * iolog.filter.keyword.regex : 正規表現版ログフィルタ
+    * iolog.filter.mode : whitelistかallowlistと書くと、iolog.filter.keywordに該当するものだけが出力。省略した場合は該当「しない」ものだけが出力。
+* SETSETTING限定で以下の項目を追加した
+    * iolog.filter.keyword.delete
+    * iolog.filter.keyword.regex.delete
+    * 上記のiolog.filterを削除できる。
+
 ## Tc559-2
 
   * 辞書読み込み・FENUM関数・他ファイルアクセス系関数について、ファイルパスの国際化対応を改善

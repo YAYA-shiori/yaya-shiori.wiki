@@ -1,3 +1,7 @@
+## Tc561-2
+
+* GETSETTING で取得できない設定がある問題を修正
+
 ## Tc561-1
 
 * UNDEFFUNC 追加

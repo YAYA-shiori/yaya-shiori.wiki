@@ -1,3 +1,20 @@
+## Tc562-1
+
+謝辞：本リリースの内容の大半は steve green ( https://github.com/steve02081504 ) 氏によって開発されました。
+
+* ISEVALUABLE
+  * EVALできるかどうかあらかじめ試す
+* SETTAMAHWND
+  * デバッグツール「玉」のウインドウハンドルを設定する
+* ISGLOBALDEFINE
+  * #globaldefine されているか確認する
+* SETGLOBALDEFINE
+  * 一時的なメモリ上の辞書 "\_RUNTIME_DIC_" に #globaldefine を追加する
+* APPEND_RUNTIME_DIC
+  * 一時的なメモリ上の辞書 "\_RUNTIME_DIC_" に関数等を追加する
+* \_FUNC_NAME_ ローカル変数
+  * 現在実行中の関数名を \_FUNC_NAME_ 変数を参照して取得できるようになった
+
 ## Tc561-2
 
 * GETSETTING で取得できない設定がある問題を修正

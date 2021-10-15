@@ -29,6 +29,12 @@ https://drive.google.com/folderview?id=0B0yCcgxQctDATzFSSmE3a2NPZlU&usp=drive_we
 
 https://github.com/ponapalt/konnoyayame
 
+# Continuous Integration Tool for GitHub #
+
+yaya-CI-check
+
+https://github.com/Taromati2/yaya-CI-check
+
 # バグ報告・機能提案 #
 http://ssp.shillest.net/bts/?project=ms&action=top
 

@@ -1,3 +1,9 @@
+## Tc562-2
+
+謝辞：本リリースの内容の **全て** は steve green ( https://github.com/steve02081504 ) 氏によって開発されました。
+
+* [YAYA-CI-Check](https://github.com/Taromati2/yaya-CI-check)への対応処理追加
+
 ## Tc562-1
 
 謝辞：本リリースの内容の大半は steve green ( https://github.com/steve02081504 ) 氏によって開発されました。

@@ -1,3 +1,11 @@
+## Tc563-1
+
+謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏の協力により開発されました。
+
+* 新関数オプション pool, nonoverlap_pool, sequential_pool, array_pool
+  * http://emily.shillest.net/ayaya/?%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E6%96%87%E6%B3%95/2.%E9%96%A2%E6%95%B0
+* UTF-8対応コードを書き直し、絵文字等で問題が起きにくくした
+
 ## Tc562-2
 
 謝辞：本リリースの内容の **全て** は steve green ( https://github.com/steve02081504 ) 氏によって開発されました。

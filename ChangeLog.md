@@ -1,3 +1,7 @@
+## Tc564-2
+
+* void指定が動かなくなっていたエンバグを steve green 氏が直してくれました。
+
 ## Tc564-1
 
 謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏のかなりの部分の協力により開発されました。

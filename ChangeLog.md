@@ -1,3 +1,16 @@
+## Tc564-1
+
+謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏のかなりの部分の協力により開発されました。
+
+* 入れ子（中括弧）指定にも選択オプションが効くようになった
+  * http://emily.shillest.net/ayaya/?%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E6%96%87%E6%B3%95/2.%E9%96%A2%E6%95%B0#icb3830b
+* pool系指定と -- をセットで使った時の挙動の改善
+* 基礎設定ファイルにlooplimitを追加、無限ループで完全に止まるのを防ぐようにした（標準10000回）
+  * http://emily.shillest.net/ayaya/?%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E6%96%87%E6%B3%95/1.%E5%9F%BA%E7%A4%8E%E8%A8%AD%E5%AE%9A#w2afd51b
+* looplimitとfncdepthで限界に達した時にエラーメッセージを吐くようにした
+* デバッグ作業目的で SLEEP() を追加した
+  * http://emily.shillest.net/ayaya/?%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E9%96%A2%E6%95%B0/SLEEP
+
 ## Tc563-1
 
 謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏の協力により開発されました。

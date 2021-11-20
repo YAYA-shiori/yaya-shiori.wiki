@@ -1,3 +1,8 @@
+## Tc565-2
+
+* FUNCDECL_ 系の失敗/成功時の返り値を設定
+* shiori.OnCallLimit / shiori.OnLoopLimit の _argv[0] に関数名、_argv[1] に行数を設定するようにした（エラーメッセージと同等になった）
+
 ## Tc565-1
 
 謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏が開発しました。

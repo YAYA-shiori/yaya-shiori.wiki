@@ -1,6 +1,6 @@
 ## Tc565-1
 
-謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏が開発しました。（今回はid:ponapaltは本当に何もやってない）
+謝辞：本リリースの内容は steve green ( https://github.com/steve02081504 ) 氏が開発しました。
 
 * 変数の読み書き・削除時に自動的に実行される関数を指定できるようになった
   * 読み：FUNCDECL_READ(変数名,関数名)

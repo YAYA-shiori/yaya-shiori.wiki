@@ -1,3 +1,8 @@
+## Tc566-1
+
+* 整数型を64bitに拡張
+* メモリ不足の際に shiori.OnMemoryLimit が呼び出されるようになった (by steve green)
+
 ## Tc565-2
 
 * FUNCDECL_ 系の失敗/成功時の返り値を設定

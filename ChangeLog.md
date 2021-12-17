@@ -1,3 +1,25 @@
+## Tc567-3
+
+* DICUNLOADできない場合がある問題の修正と、それに伴うリファクタリング
+
+謝辞：本リリースの内容は [steve green](https://github.com/steve02081504) 氏が開発しました。
+
+## Tc567-2
+
+* CLEARERRORLOGシステム関数を実装（エラーログ消去）
+* 基礎設定maxlognumでGETERRORLOGのためにメモリ上に記録する最大値を指定できるようになった
+* load関数内でGETERRORLOGできない問題を修正
+
+謝辞：本リリースの内容は [steve green](https://github.com/steve02081504) 氏が開発しました。
+
+## Tc567-1
+
+* all, last, melt_など各種択一指定を追加
+    * [マニュアル/文法/2.関数](http://emily.shillest.net/ayaya/?%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E6%96%87%E6%B3%95/2.%E9%96%A2%E6%95%B0)
+* switch文が正しく動作しない問題を修正
+
+謝辞：本リリースの内容は [steve green](https://github.com/steve02081504) 氏が開発しました。
+
 ## Tc566-2
 
 * 整数演算を64bitに拡張した時の後始末、その他ものもろ

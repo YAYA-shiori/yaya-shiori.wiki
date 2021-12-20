@@ -1,3 +1,12 @@
+## Tc568-1
+
+* ARRAYDEDUP (配列から重複要素を取り除く)
+* STRDIGEST (FDIGESTの文字列版)
+* LINT_ではじまる内部関数群 (作業中？)
+* 入れ子内の択一指定の一部がうまく動かない問題を修正
+
+謝辞：本リリースは [steve green](https://github.com/steve02081504) 氏の提供によりお送りします。
+
 ## Tc567-4
 
 * 基礎設定ファイルにsetting.charset定義を追加

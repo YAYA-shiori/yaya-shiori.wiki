@@ -35,6 +35,10 @@ yaya-CI-check
 
 https://github.com/Taromati2/yaya-CI-check
 
+# デバッグツール「玉」 / Debug tool "Tama" #
+
+https://github.com/nikolat/tama
+
 # バグ報告・機能提案 #
 http://ssp.shillest.net/bts/?project=ms&action=top
 

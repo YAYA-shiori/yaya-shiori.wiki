@@ -1,3 +1,15 @@
+## Tc569-8
+* ダブルクオートが2つ連続する場合のエスケープ処理の不具合を修正 ( steve green )
+
+## Tc569-7
+* SETTAMAHWNDの再バグ修正 ( steve green )
+* ファイルサイズ取得関数のせいで旧いOSで起動できない問題を修正
+* ファイルパス取得部をUnicode対応
+
+## Tc569-6
+* SETTAMAHWNDのバグ修正 ( steve green )
+* msg M0000 のログ表示エラーが出る問題を仮修正（設定ファイル読み込み前なのでmessagetxtを読めていないからどうしようもない）
+
 ## Tc569-5
 * TOLOWER / TOUPPER の第2パラメータにロケール指定を追加
 

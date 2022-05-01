@@ -1,3 +1,6 @@
+## Tc569-10
+* 配列をTOSTRした時にSETDELIMを考慮しない問題を修正 ( steve green )
+
 ## Tc569-9
 * dicdirで.tmpと.bak拡張子をスキップするようにした
 

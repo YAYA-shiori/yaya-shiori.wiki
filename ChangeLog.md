@@ -1,5 +1,5 @@
 ## Tc569-11
-* 特定の環境(Wine上?)でMOVEFILE/REPLACEFILEの挙動が怪しい問題を修正 ( steve02081504 )
+* 特定の環境(Wine上?)でMOVEFILE/REPLACEFILEの挙動が怪しい問題を修正 ( steve green )
 * LICENSE関数の出力でzlibは要らないので削除した
 
 ## Tc569-10

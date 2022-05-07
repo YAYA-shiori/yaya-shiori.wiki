@@ -1,3 +1,7 @@
+## Tc569-11
+* 特定の環境(Wine上?)でMOVEFILE/REPLACEFILEの挙動が怪しい問題を修正 ( steve02081504 )
+* LICENSE関数の出力でzlibは要らないので削除した
+
 ## Tc569-10
 * 配列をTOSTRした時にSETDELIMを考慮しない問題を修正 ( steve green )
 
